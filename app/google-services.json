@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922202259482",
+    "project_id": "chumbile-evento",
+    "storage_bucket": "chumbile-evento.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922202259482:android:cb7ea4eb5a17859d5391a3",
+        "android_client_info": {
+          "package_name": "com.example.chumbil_exam5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2RGnwybvXyid6nh2k3iQCzrJk9i2bnRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
